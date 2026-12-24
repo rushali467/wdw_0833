@@ -9,54 +9,72 @@
         body{
             font-family:Arial, sans-serif;
             background-color:#acaca0;
-            text-align: center;
             margin:20px;
+            text-align:center;
         }
 
-        h1{
-            color:black;
-            margin-bottom: 30px;
+        .header{
+            background-color:black;
+            color:white;
+            padding: 12px;
+            font-size: 20px;
+            margin-bottom: 20px;
         }
 
         .product-box{
             background-color:white;
             width: 500px;
             margin: 0 auto;
-            padding: 15px;
-            border: 2px solid gray;
-            border-radius:8px;   
+            padding: 10px;
+            border: 2px solid gray;  
+        }
+        
+        .product{
+            width:95%;
+            background-color: white;
+            text-align: left;
         }
 
         .product-box img{
-            width: 80%;
-            height: 60%;
+            width: 70%;
+            height: 45%;
             border-radius: 5px;
+            object-fit:contain;
+            display:block;
+            margin: auto;
         }
 
-        .product-box h2{
+        h4{
             color:black;
-
-
+            font-size: 14px;
+            margin: 5px 0;
         }
 
-        .description{
+        p{
             color: dimgray;
             font-size: 14px;
             margin: 10px 0;
         }
 
         .price{
-            color: red;
-            margin-bottom: 15px;
-            size: 
+            color: green;
+            font-weight:bold;
         }
 
-        .button{
+        del{
+            color: gray;
+            font-size: 10 px;
+            margin-left: 5px;
+        }
+
+        button{
             background-color: blue;
             color: white;
             padding: 10px 20px;
             border:none;
             border-radius: 5px;
+            cursor:pointer;
+            padding: 5px;
         }
 
         button:hover{
@@ -67,14 +85,23 @@
 </head>
 <body>
     <div class="product-box">
-        <h1> My E-Commerce Store</h1>
-        <figure>
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt20-kX7E-nAM9m7wT_WOx7J8yegW2X0B8dabd5iVMOw&s=10.jpg">
-            <figcaption></figcaption>
-        </figure>
-        <h2>Classic Cotton Tshirt</h2>
-        <p>Soft breathable cotton.Regular fit. Available in multiple colours</p>
-        
+        <div class ="header">
+            ShopEasy
+        </div>
 
+        <div class="product">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQixkkj9T7IsDuahTPrQwUD0xkkL1INMVBUBA&s%22.jpg" alt="Classic Cotton Tshirt">
+        <h4>Classic Cotton Tshirt</h4>
+        <p>Soft, breathable cotton.Regular fit. Available in multiple colours.</p>
+
+        <p class="price">
+            ₹799
+            <del>₹1,199</del>
+        </p>
+
+        <button>Add to Cart</button>
+
+        </div>        
     </div>
 </body>
